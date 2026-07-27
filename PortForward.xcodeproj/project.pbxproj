@@ -1,0 +1,264 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B00000000000000000000001 /* PortForwardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000001 /* PortForwardApp.swift */; };
+		B00000000000000000000002 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000002 /* AppModel.swift */; };
+		B00000000000000000000003 /* TunnelConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000003 /* TunnelConfiguration.swift */; };
+		B00000000000000000000004 /* ReconnectPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000004 /* ReconnectPolicy.swift */; };
+		B00000000000000000000005 /* RuntimePaths.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000005 /* RuntimePaths.swift */; };
+		B00000000000000000000006 /* TunnelRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000006 /* TunnelRepository.swift */; };
+		B00000000000000000000007 /* CredentialStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000007 /* CredentialStore.swift */; };
+		B00000000000000000000008 /* SSHCommandBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000008 /* SSHCommandBuilder.swift */; };
+		B00000000000000000000009 /* AskPassBroker.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000009 /* AskPassBroker.swift */; };
+		B0000000000000000000000A /* TunnelLogStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000A /* TunnelLogStore.swift */; };
+		B0000000000000000000000B /* SSHProcessRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000B /* SSHProcessRunner.swift */; };
+		B0000000000000000000000C /* NetworkStatusMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000C /* NetworkStatusMonitor.swift */; };
+		B0000000000000000000000D /* SingleInstanceLock.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000D /* SingleInstanceLock.swift */; };
+		B0000000000000000000000E /* TunnelRuntimeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000E /* TunnelRuntimeManager.swift */; };
+		B0000000000000000000000F /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000F /* MainView.swift */; };
+		B00000000000000000000010 /* TunnelDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000010 /* TunnelDetailView.swift */; };
+		B00000000000000000000011 /* TunnelEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000011 /* TunnelEditorView.swift */; };
+		B00000000000000000000012 /* MenuBarContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000012 /* MenuBarContent.swift */; };
+		B00000000000000000000013 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000013 /* SettingsView.swift */; };
+		B00000000000000000000014 /* AskPassWire.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000014 /* AskPassWire.swift */; };
+		B00000000000000000000015 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000015 /* main.swift */; };
+		B00000000000000000000016 /* CoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000016 /* CoreTests.swift */; };
+		B00000000000000000000017 /* RepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000017 /* RepositoryTests.swift */; };
+		B00000000000000000000018 /* AskPassTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000018 /* AskPassTests.swift */; };
+		B00000000000000000000019 /* RuntimeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000019 /* RuntimeTests.swift */; };
+		B0000000000000000000001A /* libPortForwardShared.a in Frameworks */ = {isa = PBXBuildFile; fileRef = FP0000000000000000000002 /* libPortForwardShared.a */; };
+		B0000000000000000000001B /* libPortForwardShared.a in Frameworks */ = {isa = PBXBuildFile; fileRef = FP0000000000000000000002 /* libPortForwardShared.a */; };
+		B0000000000000000000001C /* libPortForwardShared.a in Frameworks */ = {isa = PBXBuildFile; fileRef = FP0000000000000000000002 /* libPortForwardShared.a */; };
+		B0000000000000000000001D /* PortForwardAskPass in Embed AskPass Helper */ = {isa = PBXBuildFile; fileRef = FP0000000000000000000003 /* PortForwardAskPass */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		B0000000000000000000001E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000001B /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CP0000000000000000000001 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = P00000000000000000000001 /* Project object */; proxyType = 1; remoteGlobalIDString = T00000000000000000000002; remoteInfo = PortForwardShared; };
+		CP0000000000000000000002 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = P00000000000000000000001 /* Project object */; proxyType = 1; remoteGlobalIDString = T00000000000000000000003; remoteInfo = PortForwardAskPass; };
+		CP0000000000000000000003 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = P00000000000000000000001 /* Project object */; proxyType = 1; remoteGlobalIDString = T00000000000000000000002; remoteInfo = PortForwardShared; };
+		CP0000000000000000000004 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = P00000000000000000000001 /* Project object */; proxyType = 1; remoteGlobalIDString = T00000000000000000000001; remoteInfo = PortForward; };
+		CP0000000000000000000005 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = P00000000000000000000001 /* Project object */; proxyType = 1; remoteGlobalIDString = T00000000000000000000002; remoteInfo = PortForwardShared; };
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		PH0000000000000000000004 /* Embed AskPass Helper */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = Contents/Helpers;
+			dstSubfolderSpec = 1;
+			files = (
+				B0000000000000000000001D /* PortForwardAskPass in Embed AskPass Helper */,
+			);
+			name = "Embed AskPass Helper";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		F00000000000000000000001 /* PortForwardApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortForwardApp.swift; sourceTree = "<group>"; };
+		F00000000000000000000002 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		F00000000000000000000003 /* TunnelConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TunnelConfiguration.swift; sourceTree = "<group>"; };
+		F00000000000000000000004 /* ReconnectPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReconnectPolicy.swift; sourceTree = "<group>"; };
+		F00000000000000000000005 /* RuntimePaths.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuntimePaths.swift; sourceTree = "<group>"; };
+		F00000000000000000000006 /* TunnelRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TunnelRepository.swift; sourceTree = "<group>"; };
+		F00000000000000000000007 /* CredentialStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CredentialStore.swift; sourceTree = "<group>"; };
+		F00000000000000000000008 /* SSHCommandBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSHCommandBuilder.swift; sourceTree = "<group>"; };
+		F00000000000000000000009 /* AskPassBroker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AskPassBroker.swift; sourceTree = "<group>"; };
+		F0000000000000000000000A /* TunnelLogStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TunnelLogStore.swift; sourceTree = "<group>"; };
+		F0000000000000000000000B /* SSHProcessRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSHProcessRunner.swift; sourceTree = "<group>"; };
+		F0000000000000000000000C /* NetworkStatusMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkStatusMonitor.swift; sourceTree = "<group>"; };
+		F0000000000000000000000D /* SingleInstanceLock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SingleInstanceLock.swift; sourceTree = "<group>"; };
+		F0000000000000000000000E /* TunnelRuntimeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TunnelRuntimeManager.swift; sourceTree = "<group>"; };
+		F0000000000000000000000F /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		F00000000000000000000010 /* TunnelDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TunnelDetailView.swift; sourceTree = "<group>"; };
+		F00000000000000000000011 /* TunnelEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TunnelEditorView.swift; sourceTree = "<group>"; };
+		F00000000000000000000012 /* MenuBarContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarContent.swift; sourceTree = "<group>"; };
+		F00000000000000000000013 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		F00000000000000000000014 /* AskPassWire.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AskPassWire.swift; sourceTree = "<group>"; };
+		F00000000000000000000015 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		F00000000000000000000016 /* CoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreTests.swift; sourceTree = "<group>"; };
+		F00000000000000000000017 /* RepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepositoryTests.swift; sourceTree = "<group>"; };
+		F00000000000000000000018 /* AskPassTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AskPassTests.swift; sourceTree = "<group>"; };
+		F00000000000000000000019 /* RuntimeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuntimeTests.swift; sourceTree = "<group>"; };
+		F0000000000000000000001A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F0000000000000000000001B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FP0000000000000000000001 /* Port Forward.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Port Forward.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FP0000000000000000000002 /* libPortForwardShared.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libPortForwardShared.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		FP0000000000000000000003 /* PortForwardAskPass */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = PortForwardAskPass; sourceTree = BUILT_PRODUCTS_DIR; };
+		FP0000000000000000000004 /* PortForwardTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PortForwardTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		PH0000000000000000000002 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (B0000000000000000000001A /* libPortForwardShared.a in Frameworks */, ); runOnlyForDeploymentPostprocessing = 0; };
+		PH0000000000000000000006 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		PH0000000000000000000008 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (B0000000000000000000001B /* libPortForwardShared.a in Frameworks */, ); runOnlyForDeploymentPostprocessing = 0; };
+		PH000000000000000000000A /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (B0000000000000000000001C /* libPortForwardShared.a in Frameworks */, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G00000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				G00000000000000000000002 /* PortForward */,
+				G00000000000000000000007 /* PortForwardShared */,
+				G00000000000000000000008 /* PortForwardAskPass */,
+				G00000000000000000000009 /* PortForwardTests */,
+				G0000000000000000000000A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G00000000000000000000002 /* PortForward */ = {
+			isa = PBXGroup;
+			children = (
+				G00000000000000000000003 /* App */,
+				G00000000000000000000004 /* Models */,
+				G00000000000000000000005 /* Services */,
+				G00000000000000000000006 /* Views */,
+				F0000000000000000000001B /* Assets.xcassets */,
+				F0000000000000000000001A /* Info.plist */,
+			);
+			path = PortForward;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000003 /* App */ = {isa = PBXGroup; children = (F00000000000000000000001 /* PortForwardApp.swift */, F00000000000000000000002 /* AppModel.swift */, ); path = App; sourceTree = "<group>"; };
+		G00000000000000000000004 /* Models */ = {isa = PBXGroup; children = (F00000000000000000000003 /* TunnelConfiguration.swift */, F00000000000000000000004 /* ReconnectPolicy.swift */, ); path = Models; sourceTree = "<group>"; };
+		G00000000000000000000005 /* Services */ = {isa = PBXGroup; children = (F00000000000000000000005 /* RuntimePaths.swift */, F00000000000000000000006 /* TunnelRepository.swift */, F00000000000000000000007 /* CredentialStore.swift */, F00000000000000000000008 /* SSHCommandBuilder.swift */, F00000000000000000000009 /* AskPassBroker.swift */, F0000000000000000000000A /* TunnelLogStore.swift */, F0000000000000000000000B /* SSHProcessRunner.swift */, F0000000000000000000000C /* NetworkStatusMonitor.swift */, F0000000000000000000000D /* SingleInstanceLock.swift */, F0000000000000000000000E /* TunnelRuntimeManager.swift */, ); path = Services; sourceTree = "<group>"; };
+		G00000000000000000000006 /* Views */ = {isa = PBXGroup; children = (F0000000000000000000000F /* MainView.swift */, F00000000000000000000010 /* TunnelDetailView.swift */, F00000000000000000000011 /* TunnelEditorView.swift */, F00000000000000000000012 /* MenuBarContent.swift */, F00000000000000000000013 /* SettingsView.swift */, ); path = Views; sourceTree = "<group>"; };
+		G00000000000000000000007 /* PortForwardShared */ = {isa = PBXGroup; children = (F00000000000000000000014 /* AskPassWire.swift */, ); path = PortForwardShared; sourceTree = "<group>"; };
+		G00000000000000000000008 /* PortForwardAskPass */ = {isa = PBXGroup; children = (F00000000000000000000015 /* main.swift */, ); path = PortForwardAskPass; sourceTree = "<group>"; };
+		G00000000000000000000009 /* PortForwardTests */ = {isa = PBXGroup; children = (F00000000000000000000016 /* CoreTests.swift */, F00000000000000000000017 /* RepositoryTests.swift */, F00000000000000000000018 /* AskPassTests.swift */, F00000000000000000000019 /* RuntimeTests.swift */, ); path = PortForwardTests; sourceTree = "<group>"; };
+		G0000000000000000000000A /* Products */ = {isa = PBXGroup; children = (FP0000000000000000000001 /* Port Forward.app */, FP0000000000000000000002 /* libPortForwardShared.a */, FP0000000000000000000003 /* PortForwardAskPass */, FP0000000000000000000004 /* PortForwardTests.xctest */, ); name = Products; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T00000000000000000000001 /* PortForward */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CL0000000000000000000002 /* Build configuration list for PBXNativeTarget "PortForward" */;
+			buildPhases = (
+				PH0000000000000000000001 /* Sources */,
+				PH0000000000000000000002 /* Frameworks */,
+				PH0000000000000000000003 /* Resources */,
+				PH0000000000000000000004 /* Embed AskPass Helper */,
+			);
+			buildRules = ();
+			dependencies = (
+				D00000000000000000000001 /* PBXTargetDependency */,
+				D00000000000000000000002 /* PBXTargetDependency */,
+			);
+			name = PortForward;
+			productName = "Port Forward";
+			productReference = FP0000000000000000000001 /* Port Forward.app */;
+			productType = "com.apple.product-type.application";
+		};
+		T00000000000000000000002 /* PortForwardShared */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CL0000000000000000000003 /* Build configuration list for PBXNativeTarget "PortForwardShared" */;
+			buildPhases = (PH0000000000000000000005 /* Sources */, PH0000000000000000000006 /* Frameworks */, );
+			buildRules = ();
+			dependencies = ();
+			name = PortForwardShared;
+			productName = PortForwardShared;
+			productReference = FP0000000000000000000002 /* libPortForwardShared.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		T00000000000000000000003 /* PortForwardAskPass */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CL0000000000000000000004 /* Build configuration list for PBXNativeTarget "PortForwardAskPass" */;
+			buildPhases = (PH0000000000000000000007 /* Sources */, PH0000000000000000000008 /* Frameworks */, );
+			buildRules = ();
+			dependencies = (D00000000000000000000003 /* PBXTargetDependency */, );
+			name = PortForwardAskPass;
+			productName = PortForwardAskPass;
+			productReference = FP0000000000000000000003 /* PortForwardAskPass */;
+			productType = "com.apple.product-type.tool";
+		};
+		T00000000000000000000004 /* PortForwardTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CL0000000000000000000005 /* Build configuration list for PBXNativeTarget "PortForwardTests" */;
+			buildPhases = (PH0000000000000000000009 /* Sources */, PH000000000000000000000A /* Frameworks */, PH000000000000000000000B /* Resources */, );
+			buildRules = ();
+			dependencies = (D00000000000000000000004 /* PBXTargetDependency */, D00000000000000000000005 /* PBXTargetDependency */, );
+			name = PortForwardTests;
+			productName = PortForwardTests;
+			productReference = FP0000000000000000000004 /* PortForwardTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		P00000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					T00000000000000000000001 = {CreatedOnToolsVersion = 16.2; };
+					T00000000000000000000002 = {CreatedOnToolsVersion = 16.2; };
+					T00000000000000000000003 = {CreatedOnToolsVersion = 16.2; };
+					T00000000000000000000004 = {CreatedOnToolsVersion = 16.2; TestTargetID = T00000000000000000000001; };
+				};
+			};
+			buildConfigurationList = CL0000000000000000000001 /* Build configuration list for PBXProject "PortForward" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh-Hans;
+			hasScannedForEncodings = 0;
+			knownRegions = (Base, "zh-Hans", en, );
+			mainGroup = G00000000000000000000001;
+			productRefGroup = G0000000000000000000000A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (T00000000000000000000001 /* PortForward */, T00000000000000000000002 /* PortForwardShared */, T00000000000000000000003 /* PortForwardAskPass */, T00000000000000000000004 /* PortForwardTests */, );
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		PH0000000000000000000003 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (B0000000000000000000001E /* Assets.xcassets in Resources */, ); runOnlyForDeploymentPostprocessing = 0; };
+		PH000000000000000000000B /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		PH0000000000000000000001 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B00000000000000000000001, B00000000000000000000002, B00000000000000000000003, B00000000000000000000004, B00000000000000000000005, B00000000000000000000006, B00000000000000000000007, B00000000000000000000008, B00000000000000000000009, B0000000000000000000000A, B0000000000000000000000B, B0000000000000000000000C, B0000000000000000000000D, B0000000000000000000000E, B0000000000000000000000F, B00000000000000000000010, B00000000000000000000011, B00000000000000000000012, B00000000000000000000013, ); runOnlyForDeploymentPostprocessing = 0; };
+		PH0000000000000000000005 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B00000000000000000000014, ); runOnlyForDeploymentPostprocessing = 0; };
+		PH0000000000000000000007 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B00000000000000000000015, ); runOnlyForDeploymentPostprocessing = 0; };
+		PH0000000000000000000009 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B00000000000000000000016, B00000000000000000000017, B00000000000000000000018, B00000000000000000000019, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D00000000000000000000001 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = T00000000000000000000002 /* PortForwardShared */; targetProxy = CP0000000000000000000001 /* PBXContainerItemProxy */; };
+		D00000000000000000000002 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = T00000000000000000000003 /* PortForwardAskPass */; targetProxy = CP0000000000000000000002 /* PBXContainerItemProxy */; };
+		D00000000000000000000003 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = T00000000000000000000002 /* PortForwardShared */; targetProxy = CP0000000000000000000003 /* PBXContainerItemProxy */; };
+		D00000000000000000000004 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = T00000000000000000000001 /* PortForward */; targetProxy = CP0000000000000000000004 /* PBXContainerItemProxy */; };
+		D00000000000000000000005 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = T00000000000000000000002 /* PortForwardShared */; targetProxy = CP0000000000000000000005 /* PBXContainerItemProxy */; };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		C00000000000000000000001 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; COPY_PHASE_STRIP = NO; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; GCC_C_LANGUAGE_STANDARD = gnu17; GCC_NO_COMMON_BLOCKS = YES; MACOSX_DEPLOYMENT_TARGET = 13.0; MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE; ONLY_ACTIVE_ARCH = YES; SDKROOT = macosx; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; SWIFT_VERSION = 6.0; }; name = Debug; };
+		C00000000000000000000002 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; COPY_PHASE_STRIP = NO; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; ENABLE_NS_ASSERTIONS = NO; GCC_C_LANGUAGE_STANDARD = gnu17; GCC_NO_COMMON_BLOCKS = YES; MACOSX_DEPLOYMENT_TARGET = 13.0; MTL_ENABLE_DEBUG_INFO = NO; SDKROOT = macosx; SWIFT_COMPILATION_MODE = wholemodule; SWIFT_OPTIMIZATION_LEVEL = "-O"; SWIFT_VERSION = 6.0; VALIDATE_PRODUCT = YES; }; name = Release; };
+		C00000000000000000000003 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = Manual; COMBINE_HIDPI_IMAGES = YES; CURRENT_PROJECT_VERSION = 1; ENABLE_APP_SANDBOX = NO; ENABLE_HARDENED_RUNTIME = YES; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = PortForward/Info.plist; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks", ); MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = "com.ts.port-forward"; PRODUCT_MODULE_NAME = PortForward; PRODUCT_NAME = "Port Forward"; SWIFT_STRICT_CONCURRENCY = complete; SWIFT_VERSION = 6.0; }; name = Debug; };
+		C00000000000000000000004 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = Manual; COMBINE_HIDPI_IMAGES = YES; CURRENT_PROJECT_VERSION = 1; ENABLE_APP_SANDBOX = NO; ENABLE_HARDENED_RUNTIME = YES; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = PortForward/Info.plist; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks", ); MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = "com.ts.port-forward"; PRODUCT_MODULE_NAME = PortForward; PRODUCT_NAME = "Port Forward"; SWIFT_STRICT_CONCURRENCY = complete; SWIFT_VERSION = 6.0; }; name = Release; };
+		C00000000000000000000005 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGNING_ALLOWED = NO; MACH_O_TYPE = staticlib; PRODUCT_MODULE_NAME = PortForwardShared; PRODUCT_NAME = PortForwardShared; SKIP_INSTALL = YES; SWIFT_STRICT_CONCURRENCY = complete; SWIFT_VERSION = 6.0; }; name = Debug; };
+		C00000000000000000000006 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGNING_ALLOWED = NO; MACH_O_TYPE = staticlib; PRODUCT_MODULE_NAME = PortForwardShared; PRODUCT_NAME = PortForwardShared; SKIP_INSTALL = YES; SWIFT_STRICT_CONCURRENCY = complete; SWIFT_VERSION = 6.0; }; name = Release; };
+		C00000000000000000000007 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = Manual; ENABLE_HARDENED_RUNTIME = YES; GENERATE_INFOPLIST_FILE = YES; PRODUCT_NAME = PortForwardAskPass; SKIP_INSTALL = YES; SWIFT_STRICT_CONCURRENCY = complete; SWIFT_VERSION = 6.0; }; name = Debug; };
+		C00000000000000000000008 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = Manual; ENABLE_HARDENED_RUNTIME = YES; GENERATE_INFOPLIST_FILE = YES; PRODUCT_NAME = PortForwardAskPass; SKIP_INSTALL = YES; SWIFT_STRICT_CONCURRENCY = complete; SWIFT_VERSION = 6.0; }; name = Release; };
+		C00000000000000000000009 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGNING_ALLOWED = NO; GENERATE_INFOPLIST_FILE = YES; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@loader_path/../Frameworks", "@executable_path/../Frameworks", ); PRODUCT_BUNDLE_IDENTIFIER = "com.ts.port-forward.tests"; PRODUCT_MODULE_NAME = PortForwardTests; PRODUCT_NAME = PortForwardTests; SWIFT_STRICT_CONCURRENCY = complete; SWIFT_VERSION = 6.0; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Port Forward.app/Contents/MacOS/Port Forward"; }; name = Debug; };
+		C0000000000000000000000A /* Release */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGNING_ALLOWED = NO; GENERATE_INFOPLIST_FILE = YES; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@loader_path/../Frameworks", "@executable_path/../Frameworks", ); PRODUCT_BUNDLE_IDENTIFIER = "com.ts.port-forward.tests"; PRODUCT_MODULE_NAME = PortForwardTests; PRODUCT_NAME = PortForwardTests; SWIFT_STRICT_CONCURRENCY = complete; SWIFT_VERSION = 6.0; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Port Forward.app/Contents/MacOS/Port Forward"; }; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CL0000000000000000000001 /* Build configuration list for PBXProject "PortForward" */ = {isa = XCConfigurationList; buildConfigurations = (C00000000000000000000001 /* Debug */, C00000000000000000000002 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		CL0000000000000000000002 /* Build configuration list for PBXNativeTarget "PortForward" */ = {isa = XCConfigurationList; buildConfigurations = (C00000000000000000000003 /* Debug */, C00000000000000000000004 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		CL0000000000000000000003 /* Build configuration list for PBXNativeTarget "PortForwardShared" */ = {isa = XCConfigurationList; buildConfigurations = (C00000000000000000000005 /* Debug */, C00000000000000000000006 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		CL0000000000000000000004 /* Build configuration list for PBXNativeTarget "PortForwardAskPass" */ = {isa = XCConfigurationList; buildConfigurations = (C00000000000000000000007 /* Debug */, C00000000000000000000008 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		CL0000000000000000000005 /* Build configuration list for PBXNativeTarget "PortForwardTests" */ = {isa = XCConfigurationList; buildConfigurations = (C00000000000000000000009 /* Debug */, C0000000000000000000000A /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = P00000000000000000000001 /* Project object */;
+}
